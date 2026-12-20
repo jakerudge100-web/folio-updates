@@ -1,0 +1,10 @@
+{
+ "version": "1.7.3",
+ "size": 114704455,
+ "sha512": "0arDe8SpppyJYQILjk3gvWfJxu3R1wbq6Ynsm0GLU7SVIqmNxy7siFUF8Cr6mggCk0VJTddXAFLbmrAVd1Pd0Q==",
+ "parts": [
+  "Folio-Setup-1.7.3.part0",
+  "Folio-Setup-1.7.3.part1",
+  "Folio-Setup-1.7.3.part2"
+ ]
+}
