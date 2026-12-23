@@ -1,10 +1,10 @@
 {
-  "version": "1.13.3",
-  "size": 126880386,
-  "sha512": "mKm3zNjKVWZefO5PG8TORc52rmZIlH7GtJA1usyiqKutKSL6HcLQWX7WGl08dyFUMJS3FYh6stJEifKEe8JDFw==",
+  "version": "1.13.4",
+  "size": 126880972,
+  "sha512": "n6yEn9BWm7llopbqEDVWK5YAIdn9jn0EOdvgjX0AJapjFXh+JO8IbCJ4fikO4x1ryjfl7kcIxqPZoUbABxgoPg==",
   "parts": [
-    "Folio-Setup-1.13.3.part0",
-    "Folio-Setup-1.13.3.part1",
-    "Folio-Setup-1.13.3.part2"
+    "Folio-Setup-1.13.4.part0",
+    "Folio-Setup-1.13.4.part1",
+    "Folio-Setup-1.13.4.part2"
   ]
 }
